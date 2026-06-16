@@ -16,9 +16,9 @@ Este roadmap define as etapas de construção da API corporativa, garantindo seg
 ### Fase 1: Fundação e Arquitetura Multi-tenant
 
 - [x] Inicialização do projeto Spring Boot com dependências essenciais.
-- [ ] Configuração do Flyway para versionamento seguro do banco de dados e auditoria contínua (Soft Deletes e timestamps).
-- [ ] Modelagem das tabelas com a coluna `company_id` (`tenant_id`).
-- [ ] Implementação de filtros globais no Hibernate para injeção automática de `company_id` nas queries.
+- [x] Configuração do Flyway para versionamento seguro do banco de dados e auditoria contínua (Soft Deletes e timestamps).
+- [x] Modelagem das tabelas com a coluna `company_id` (`tenant_id`).
+- [x] Implementação de filtros globais no Hibernate para injeção automática de `company_id` nas queries.
 
 ### Fase 2: Segurança, RBAC e Autenticação
 
